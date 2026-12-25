@@ -2,7 +2,9 @@
 
 I demonstrate how to automate departmental attendance reporting using Python's standard library. The included data is synthetic. The script groups shift records, calculates absence rate and regular-hours coverage, and exports a management-ready CSV.
 
-![Computed report preview](report_preview.png)
+![Data-derived interactive dashboard design](report_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
 
 [Source dataset](attendance.csv) | [Python script](report.py) | [Generated report](department_report.csv)
 
