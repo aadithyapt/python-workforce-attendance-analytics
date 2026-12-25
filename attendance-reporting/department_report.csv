@@ -1,0 +1,5 @@
+department,records,absent_days,scheduled_hours,regular_hours,overtime_hours,absence_rate,coverage_rate
+Finance,450,25,3600.0,3278.0,328.0,0.0556,0.9106
+Operations,660,73,5280.0,4559.0,440.0,0.1106,0.8634
+Sales,690,42,5520.0,5020.0,439.0,0.0609,0.9094
+Support,600,38,4800.0,4333.0,423.0,0.0633,0.9027
